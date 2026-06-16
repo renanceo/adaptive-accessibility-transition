@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.figure_deps/
+.mplconfig/
+.matplotlib-cache/
+pdf_audit_renders/
+highlights_render/

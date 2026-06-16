@@ -1,0 +1,20 @@
+{
+  "title": "Data and code for Mesoscopic Accessibility, Basin Transport, and Memory in Adaptive Landscape Systems",
+  "creators": [
+    {
+      "name": "Gong, Ze",
+      "affiliation": "Independent Researcher, Shanghai, China"
+    }
+  ],
+  "description": "Curated data, code, and figure-generation scripts supporting the manuscript Mesoscopic Accessibility, Basin Transport, and Memory in Adaptive Landscape Systems.",
+  "license": "MIT",
+  "keywords": [
+    "adaptive landscapes",
+    "accessibility",
+    "basin transport",
+    "hysteresis",
+    "coarse-graining",
+    "complex systems"
+  ],
+  "upload_type": "dataset"
+}
